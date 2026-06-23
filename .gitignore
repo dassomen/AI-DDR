@@ -3,4 +3,6 @@ node_modules/
 __pycache__/
 uploads/
 .env
-dist/
+
+backend/ddr_report.pdf
+backend/extracted_images/
